@@ -1,16 +1,36 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Moniruzzaman86/Moniruzzaman86** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Moniruzzaman Monir 👋
 
-Here are some ideas to get you started:
+**WordPress & WooCommerce developer · Custom plugin expert · AI product builder**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Turning ideas into working products.
+
+[![Website](https://img.shields.io/badge/Website-trustwebzone.com-7c5cff?style=for-the-badge&logo=googlechrome&logoColor=white)](https://trustwebzone.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/moniruzzaman-monir-358199228)
+[![Email](https://img.shields.io/badge/Email-Contact-22d3ee?style=for-the-badge&logo=gmail&logoColor=white)](mailto:work.moniruzzaman86@gmail.com)
+
+</div>
+
+---
+
+## 🚀 Latest Products
+
+| | Project | What it is | Stack |
+|---|---|---|---|
+| 🤖 | **[Nova — AI Agent Chatbot](https://github.com/Moniruzzaman86/ai-agent-chatbot)** | Support agent UI that plans, calls tools (orders, products, refunds, human handoff) and answers. *UI demo with simulated responses.* | HTML · CSS · JS |
+| ✨ | **[Woo AI Assistant](https://github.com/Moniruzzaman86/woo-ai-assistant)** | WooCommerce dashboard with KPIs, AI suggestions and a product description generator. *UI demo with simulated data.* | HTML · CSS · JS |
+| 🛒 | **[ClickMart](https://github.com/Moniruzzaman86/clickmart-backend)** | Marketplace platform ([frontend](https://github.com/Moniruzzaman86/frontend)) | JavaScript |
+| 🔌 | **[Advanced GeoDirectory Filter](https://github.com/Moniruzzaman86/custom-advanced-geodirectory-filter)** | Custom advanced search filter for GeoDirectory | PHP · WordPress |
+
+## 🛠️ What I do
+
+- **WordPress & WooCommerce** — custom themes, checkout flows, store optimisation
+- **Custom plugin development** — tailored PHP plugins built around your workflow
+- **AI integration** — chatbots, agents and content automation for stores
+- **Frontend** — modern, responsive, premium UI
+
+## 💼 Let's work together
+
+Need a custom plugin, a WooCommerce store, or an AI assistant for your business?
+👉 [trustwebzone.com](https://trustwebzone.com) · work.moniruzzaman86@gmail.com
