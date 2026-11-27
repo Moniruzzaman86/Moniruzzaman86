@@ -26,7 +26,7 @@ Turning ideas into working products.
 
 ## 🛠️ What I do
 
-- **WordPress & WooCommerce** — custom themes, checkout flows, store optimisation
+- **WordPress & WooCommerce** — WordPress Woocommerce store, Ecommerce Website, custom themes, checkout flows, Custom Product Page, store optimisation
 - **Custom plugin development** — tailored PHP plugins built around your workflow
 - **AI integration** — chatbots, agents and content automation for stores
 - **Frontend** — modern, responsive, premium UI
