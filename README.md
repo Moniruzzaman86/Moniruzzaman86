@@ -19,7 +19,7 @@ Turning ideas into working products.
 | | Project | What it is | Stack |
 |---|---|---|---|
 | 🤖 | **[Nova — AI Agent Chatbot](https://github.com/Moniruzzaman86/ai-agent-chatbot)** | Support agent UI that plans, calls tools (orders, products, refunds, human handoff) and answers. *UI demo with simulated responses.* | HTML · CSS · JS |
-| ✨ | **[Woo AI Assistant](https://github.com/Moniruzzaman86/woo-ai-assistant)** | WooCommerce dashboard with KPIs, AI suggestions and a product description generator. *UI demo with simulated data.* | HTML · CSS · JS |
+| ✨ | **[Woo AI Assistant](https://github.com/Moniruzzaman86/woo-ai-assistant)** | WooCommerce operations dashboard with an AI assistant that tracks and duplicates orders, scores abandoned carts and drafts recovery emails, plus stock alerts and coupons. *UI demo with simulated data.* | HTML · CSS · JS |
 | 🛒 | **[ClickMart](https://github.com/Moniruzzaman86/clickmart-backend)** | Marketplace platform ([frontend](https://github.com/Moniruzzaman86/frontend)) | JavaScript |
 | 🔌 | **[Advanced GeoDirectory Filter](https://github.com/Moniruzzaman86/custom-advanced-geodirectory-filter)** | Custom advanced search filter for GeoDirectory | PHP · WordPress |
 
