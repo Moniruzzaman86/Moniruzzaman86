@@ -9,6 +9,7 @@ Turning ideas into working products.
 [![Website](https://img.shields.io/badge/Website-trustwebzone.com-7c5cff?style=for-the-badge&logo=googlechrome&logoColor=white)](https://trustwebzone.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/moniruzzaman-monir-358199228)
 [![Email](https://img.shields.io/badge/Email-Contact-22d3ee?style=for-the-badge&logo=gmail&logoColor=white)](mailto:work.moniruzzaman86@gmail.com)
+[![Resume](https://img.shields.io/badge/Resume-View_Online-ff6a3d?style=for-the-badge&logo=readme&logoColor=white)](https://moniruzzaman86.github.io)
 
 </div>
 
